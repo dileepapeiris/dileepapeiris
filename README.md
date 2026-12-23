@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.svg?v=1"/><img src="assets/hero-day.svg?v=1" width="100%" alt="dileepa peiris: final year undergraduate and open source contributor"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.svg?v=2"/><img src="assets/hero-day.svg?v=2" width="100%" alt="dileepa peiris: final year undergraduate at IIT"/></picture>
 
 <p align="center">open source contributor to</p>
 
