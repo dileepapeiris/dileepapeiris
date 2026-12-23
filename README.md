@@ -1,28 +1,20 @@
-<div align="center">
+### dileepa peiris
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/header.svg?v=2"/><img src="cards/light/header.svg?v=2" width="100%" alt="Dileepa Peiris: final year undergraduate and open source contributor to Expo, AndroidX and WSO2"/></picture>
+final year undergraduate at the university of westminster (iit) and open source contributor.
 
-<a href="https://dileepapeiris.is-a.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=vercel&logoColor=e6edf3"/><img src="https://img.shields.io/badge/PORTFOLIO-f6f8fa?style=for-the-badge&logo=vercel&logoColor=1f2328&labelColor=f6f8fa" alt="PORTFOLIO"/></picture></a>
-<a href="https://x.com/dileepa_dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=e6edf3"/><img src="https://img.shields.io/badge/X-f6f8fa?style=for-the-badge&logo=x&logoColor=1f2328&labelColor=f6f8fa" alt="X"/></picture></a>
-<a href="mailto:dileepapeiris5@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=e6edf3"/><img src="https://img.shields.io/badge/EMAIL-f6f8fa?style=for-the-badge&logo=gmail&logoColor=1f2328&labelColor=f6f8fa" alt="EMAIL"/></picture></a>
-<a href="https://github.com/dileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=e6edf3"/><img src="https://img.shields.io/badge/GITHUB-f6f8fa?style=for-the-badge&logo=github&logoColor=1f2328&labelColor=f6f8fa" alt="GITHUB"/></picture></a>
+<br/>
 
-</div>
+**open source**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/about.svg?v=3"/><img src="cards/light/about.svg?v=3" width="100%" alt="About"/></picture>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Adileepapeiris+org%3Awso2-open-operations+org%3Aopensuperapp+org%3Awso2+org%3Aasgardeo"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-wso2.svg?v=1"/><img src="cards/light/org-wso2.svg?v=1" width="100%" alt="wso2: 406 merged, 1 open"/></picture></a>
+<a href="https://github.com/expo/expo/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-expo.svg?v=1"/><img src="cards/light/org-expo.svg?v=1" width="100%" alt="expo: 21 merged, 14 open"/></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Adileepapeiris+org%3Aopenmrs"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-openmrs.svg?v=1"/><img src="cards/light/org-openmrs.svg?v=1" width="100%" alt="openmrs: 3 merged, 3 open"/></picture></a>
+<a href="https://android-review.googlesource.com/c/platform/frameworks/support/+/4389664"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-androidx.svg?v=1"/><img src="cards/light/org-androidx.svg?v=1" width="100%" alt="androidx: 1 merged, 0 open"/></picture></a>
+<a href="https://github.com/react/react-native/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-react-native.svg?v=1"/><img src="cards/light/org-react-native.svg?v=1" width="100%" alt="react native: 0 merged, 2 open"/></picture></a>
+<a href="https://github.com/apache/wayang/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/org-apache.svg?v=1"/><img src="cards/light/org-apache.svg?v=1" width="100%" alt="apache: 0 merged, 1 open"/></picture></a>
 
-<a href="https://github.com/expo/expo/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/expo.svg?v=6"/><img src="cards/light/expo.svg?v=6" width="100%" alt="Expo contributions"/></picture></a>
+<sub>431 merged · 21 open across 6 organizations · updated 12/23/26</sub>
 
-<a href="https://android-review.googlesource.com/c/platform/frameworks/support/+/4389664"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/androidx.svg?v=2"/><img src="cards/light/androidx.svg?v=2" width="100%" alt="AndroidX contribution: Jetpack Compose Material3 ModalBottomSheet fix, Gerrit change 4389664, merged 11/16/26"/></picture></a>
+<br/>
 
-<a href="https://github.com/wso2-open-operations/cs-tools/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/portal.svg?v=2"/><img src="cards/light/portal.svg?v=2" width="100%" alt="WSO2 Customer Portal contributions"/></picture></a>
-
-<a href="https://github.com/opensuperapp/opensuperapp/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/superapp.svg?v=2"/><img src="cards/light/superapp.svg?v=2" width="100%" alt="WSO2 Open Super App contributions"/></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/con.svg?v=2"/><img src="cards/light/con.svg?v=2" width="100%" alt="WSO2Con apps"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/at_wso2.svg?v=2"/><img src="cards/light/at_wso2.svg?v=2" width="100%" alt="More WSO2 open source: Authenticator, Asgardeo SDK, Oxygen UI"/></picture>
-
-<a href="https://github.com/pulls?q=is%3Apr+author%3Adileepapeiris"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/more.svg?v=2"/><img src="cards/light/more.svg?v=2" width="100%" alt="More open source contributions"/></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/footer.svg?v=2"/><img src="cards/light/footer.svg?v=2" width="100%" alt="Currently"/></picture>
+[portfolio](https://dileepapeiris.is-a.dev) · [x](https://x.com/dileepa_dev) · [email](mailto:dileepapeiris5@gmail.com)
